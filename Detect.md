@@ -1,1 +1,0 @@
-- Espaço reservado para a explicação do código unificado -
