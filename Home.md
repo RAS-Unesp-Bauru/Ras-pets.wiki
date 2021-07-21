@@ -2,7 +2,7 @@
 
 Este é o projeto de um comedouro automático para cães e gatos.
 
-![](https://user-images.githubusercontent.com/68620497/126541260-b63da37b-3e8c-40d8-87a9-53c6e798f561.png)
+<a href="url"><img src="https://user-images.githubusercontent.com/68620497/126541260-b63da37b-3e8c-40d8-87a9-53c6e798f561.png" align="left" height="48" width="48" ></a>
 
 # Introdução
 
